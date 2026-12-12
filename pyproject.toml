@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tem-particle-morphometry"
+version = "0.1.0"
+description = "Batch particle analysis for transmission electron microscopy images"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=1.26,<2",
+    "pandas",
+    "pillow",
+    "pycocotools",
+    "scikit-image",
+    "scipy",
+    "supervision[coco]==0.33.2",
+    "tifffile",
+    "typer",
+]
+
+[project.scripts]
+tem = "tem.cli:app"
+
+[project.optional-dependencies]
+gpu = [
+    "sam3",
+    "torch==2.10.0",
+    "torchvision==0.25.0",
+    "einops",
+    "psutil",
+    "setuptools<82",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.uv.sources]
+sam3 = { git = "https://github.com/facebookresearch/sam3.git", rev = "e5c4f025d249bee7882e25251e6c331f3830d101" }
+torch = { index = "pytorch-cu128" }
+torchvision = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[[tool.uv.index]]
+name = "pypi"
+url = "https://pypi.org/simple"
+default = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

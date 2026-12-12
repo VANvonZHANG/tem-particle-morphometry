@@ -1,0 +1,1795 @@
+{
+  "info": {
+    "description": "Synthetic bright-field TEM phantom; fields/ is the image root."
+  },
+  "licenses": [],
+  "categories": [
+    {
+      "id": 1,
+      "name": "mineral_dust",
+      "supercategory": "common-objects"
+    },
+    {
+      "id": 2,
+      "name": "sea_salt",
+      "supercategory": "common-objects"
+    },
+    {
+      "id": 3,
+      "name": "soa_like",
+      "supercategory": "common-objects"
+    }
+  ],
+  "images": [
+    {
+      "id": 1,
+      "file_name": "field_001.tif",
+      "height": 768,
+      "width": 768,
+      "synthetic": true,
+      "nm_per_px": 16.0
+    },
+    {
+      "id": 2,
+      "file_name": "field_002.tif",
+      "height": 768,
+      "width": 768,
+      "synthetic": true,
+      "nm_per_px": 16.0
+    },
+    {
+      "id": 3,
+      "file_name": "field_003.tif",
+      "height": 768,
+      "width": 768,
+      "synthetic": true,
+      "nm_per_px": 16.0
+    },
+    {
+      "id": 4,
+      "file_name": "field_004.tif",
+      "height": 768,
+      "width": 768,
+      "synthetic": true,
+      "nm_per_px": 16.0
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 3,
+      "bbox": [
+        714,
+        585,
+        5,
+        4
+      ],
+      "area": 16.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "ZRh`02mg02O0001NgUT1"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 1810,
+        "synthetic": true,
+        "center_um": [
+          -119.67813781003724,
+          3.24838908521906
+        ],
+        "nominal_width_um": 0.08276820654244352,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 2,
+      "image_id": 1,
+      "category_id": 3,
+      "bbox": [
+        266,
+        304,
+        4,
+        4
+      ],
+      "area": 14.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "aiW63lg01000OaVe;"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 7571,
+        "synthetic": true,
+        "center_um": [
+          -126.85456419191223,
+          -1.2475356993393234
+        ],
+        "nominal_width_um": 0.0698824459694629,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 3,
+      "image_id": 1,
+      "category_id": 2,
+      "bbox": [
+        641,
+        210,
+        39,
+        37
+      ],
+      "area": 1079.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "RoP?7fg05L3N2M3M3N2M2O2N2O0O2O001O001O001O000010O001O001O001O0O2O0O2N2N1N3N2M3M3M4LSiQ2"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 10552,
+        "synthetic": true,
+        "center_um": [
+          -120.57279630296694,
+          -2.4900303022618573
+        ],
+        "nominal_width_um": 0.5910424067299629,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 4,
+      "image_id": 1,
+      "category_id": 3,
+      "bbox": [
+        500,
+        306,
+        12,
+        15
+      ],
+      "area": 144.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "fYg;8fg03N2N2O000000O101N2M5J\\fo5"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 35833,
+        "synthetic": true,
+        "center_um": [
+          -123.05346919762383,
+          -1.1309695984164136
+        ],
+        "nominal_width_um": 0.248932132389365,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 5,
+      "image_id": 1,
+      "category_id": 3,
+      "bbox": [
+        389,
+        520,
+        10,
+        12
+      ],
+      "area": 88.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "]XT92kg05M3N001N11O0O2O1MgWd8"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 66275,
+        "synthetic": true,
+        "center_um": [
+          -124.83448466807977,
+          2.2745769448224564
+        ],
+        "nominal_width_um": 0.18286972782240535,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 6,
+      "image_id": 1,
+      "category_id": 3,
+      "bbox": [
+        599,
+        252,
+        4,
+        3
+      ],
+      "area": 9.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "m_Q>1ng02O00OU`k3"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 82060,
+        "synthetic": true,
+        "center_um": [
+          -121.52348635753378,
+          -2.0929730785835545
+        ],
+        "nominal_width_um": 0.061921616857261816,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 7,
+      "image_id": 1,
+      "category_id": 3,
+      "bbox": [
+        302,
+        714,
+        14,
+        12
+      ],
+      "area": 140.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "^VS76ig02N2N100O1000000000O2N1O2NeYb:"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 146784,
+        "synthetic": true,
+        "center_um": [
+          -126.19947834176492,
+          5.379164180455064
+        ],
+        "nominal_width_um": 0.24341872519447244,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 8,
+      "image_id": 1,
+      "category_id": 3,
+      "bbox": [
+        324,
+        133,
+        7,
+        8
+      ],
+      "area": 43.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "VTc74kg02O1O1O01N2NjcW:"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 181003,
+        "synthetic": true,
+        "center_um": [
+          -125.9023336110397,
+          -3.9586142023215416
+        ],
+        "nominal_width_um": 0.13322161719085632,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 9,
+      "image_id": 1,
+      "category_id": 3,
+      "bbox": [
+        644,
+        632,
+        17,
+        17
+      ],
+      "area": 226.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "ocS?5ig04L3N2N101N10000000O100O2O1N2M4LUd_2"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 211684,
+        "synthetic": true,
+        "center_um": [
+          -120.70324788914422,
+          4.101686030189057
+        ],
+        "nominal_width_um": 0.2900971730502302,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 10,
+      "image_id": 1,
+      "category_id": 3,
+      "bbox": [
+        651,
+        359,
+        7,
+        8
+      ],
+      "area": 42.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "ZcX?3lg02N2N10O101NiTb2"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 214154,
+        "synthetic": true,
+        "center_um": [
+          -120.66757003956695,
+          -0.3367985664349362
+        ],
+        "nominal_width_um": 0.1257179122299164,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 11,
+      "image_id": 1,
+      "category_id": 3,
+      "bbox": [
+        684,
+        142,
+        3,
+        4
+      ],
+      "area": 9.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "_TQ`02mg02OOccl1"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 286965,
+        "synthetic": true,
+        "center_um": [
+          -120.17158104725536,
+          -3.846041489130357
+        ],
+        "nominal_width_um": 0.06195545515519633,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 12,
+      "image_id": 1,
+      "category_id": 3,
+      "bbox": [
+        628,
+        102,
+        15,
+        13
+      ],
+      "area": 150.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "YSg>6hg03O1N101O001O0001O0O2O1N2O2Lfdm2"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 292076,
+        "synthetic": true,
+        "center_um": [
+          -120.98214360533257,
+          -4.409840771543941
+        ],
+        "nominal_width_um": 0.2482305325120519,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 13,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        311,
+        178,
+        62,
+        82
+      ],
+      "area": 3253.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "Q^Y7a0^g03M3N1N3M3M3M3N2M3M3M3M3N2M2N3M3M3N2M3N2O1N2O000O1000O10O10O10O10O1N2O001N2O1N101N2O001N2O1N2O2N3L3N2M3N2N2M3N2M3N2M7J8H8G^PX9"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 299991,
+        "synthetic": true,
+        "center_um": [
+          -125.68460924438727,
+          -2.636172216697105
+        ],
+        "nominal_width_um": 1.6600717706681882,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 14,
+      "image_id": 1,
+      "category_id": 2,
+      "bbox": [
+        587,
+        174,
+        92,
+        93
+      ],
+      "area": 5771.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "]^h=:cg06K5K4M2M4M3M2N2N3M2N2N2N3M2N2N2N2O1N2N2N2N2O1N2N3N1N2O1N2O1O0O2O1O1O1O1O001O1O1O0010O01O010O01O00100O001O1O001O1O1O1O1N2O1O0O2O2M2O1N2N2O1N2N2N2N2N2N2O1N3M2N2N2N2N3M2N3M2M4M3L4M3K7IPaR2"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 321156,
+        "synthetic": true,
+        "center_um": [
+          -121.01730298648135,
+          -2.616494401251657
+        ],
+        "nominal_width_um": 1.4881601479451274,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 15,
+      "image_id": 1,
+      "category_id": 3,
+      "bbox": [
+        343,
+        410,
+        6,
+        6
+      ],
+      "area": 28.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "ldQ83lg02N1001O1NUki9"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 376821,
+        "synthetic": true,
+        "center_um": [
+          -125.60572449079746,
+          0.46941178970496367
+        ],
+        "nominal_width_um": 0.10027104580002982,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 16,
+      "image_id": 1,
+      "category_id": 3,
+      "bbox": [
+        92,
+        742,
+        12,
+        14
+      ],
+      "area": 140.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "YgU27hg03M2N2O00000001O0O2N3LhXa?"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 410169,
+        "synthetic": true,
+        "center_um": [
+          -129.578262164315,
+          5.840473173651844
+        ],
+        "nominal_width_um": 0.2305500973923658,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 17,
+      "image_id": 1,
+      "category_id": 3,
+      "bbox": [
+        331,
+        600,
+        5,
+        5
+      ],
+      "area": 19.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "jjh71ng03M1001OW]S:"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 474927,
+        "synthetic": true,
+        "center_um": [
+          -125.80160699473481,
+          3.499456115540397
+        ],
+        "nominal_width_um": 0.08163889615779253,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 18,
+      "image_id": 1,
+      "category_id": 3,
+      "bbox": [
+        152,
+        380,
+        6,
+        4
+      ],
+      "area": 22.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "l[b34lg000000001NTTY>"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 480131,
+        "synthetic": true,
+        "center_um": [
+          -128.66948021151643,
+          -0.032428475587948924
+        ],
+        "nominal_width_um": 0.09655994087613676,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 19,
+      "image_id": 1,
+      "category_id": 2,
+      "bbox": [
+        555,
+        356,
+        71,
+        72
+      ],
+      "area": 3458.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "YdP=6gg06K4L4L3N2M3N2N2N2M3N2N2N2N2N1O2M3N2N2N2N1O2N2N2O0O2N1O2O0O101O0O1000000000O10001N100O2O0O2N2N1O2N2N2N2N1O2N2N2N2N2M3N1O2N2N2M3N2N2N3L3M4L4LSTZ3"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 482149,
+        "synthetic": true,
+        "center_um": [
+          -121.69180464831607,
+          0.12733583134195214
+        ],
+        "nominal_width_um": 1.0398922490425433,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 20,
+      "image_id": 2,
+      "category_id": 1,
+      "bbox": [
+        31,
+        136,
+        60,
+        61
+      ],
+      "area": 2297.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "Z\\g04lg0>B3M2M3N3M2N2N3M1O1O1O1O1O1O1O1N200O1000O0100O100O100O10000O100O01O001O001O2N100O2N1O1O1O2N1O1O2N1N2O2M2N2O1N3N1N2N5L^bk?"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 10670,
+        "synthetic": true,
+        "center_um": [
+          -880.1593775198719,
+          -753.4270639464261
+        ],
+        "nominal_width_um": 1.4270568572462632,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 21,
+      "image_id": 2,
+      "category_id": 3,
+      "bbox": [
+        56,
+        90,
+        13,
+        12
+      ],
+      "area": 120.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "mRZ14jg04N1N101O00001OO2O001N3MSU\\`0"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 31171,
+        "synthetic": true,
+        "center_um": [
+          -880.1411231342562,
+          -754.6127281936718
+        ],
+        "nominal_width_um": 0.21845562102269828,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 22,
+      "image_id": 2,
+      "category_id": 3,
+      "bbox": [
+        727,
+        236,
+        5,
+        5
+      ],
+      "area": 19.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "^_Qa01mg03O1O01Ochj0"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 65079,
+        "synthetic": true,
+        "center_um": [
+          -869.4649069821213,
+          -752.3269087881569
+        ],
+        "nominal_width_um": 0.08524076783268239,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 23,
+      "image_id": 2,
+      "category_id": 3,
+      "bbox": [
+        628,
+        144,
+        10,
+        10
+      ],
+      "area": 76.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "cTg>2lg05M0O2O001OO101O1N_[Q3"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 78619,
+        "synthetic": true,
+        "center_um": [
+          -871.0098835164002,
+          -753.7658266341163
+        ],
+        "nominal_width_um": 0.16258850762687332,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 24,
+      "image_id": 2,
+      "category_id": 2,
+      "bbox": [
+        441,
+        645,
+        157,
+        123
+      ],
+      "area": 16011.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "d^[:b0Xg08H8H7I7H8I6J7I6K6I6L5L3M4N1N2O1O2N100O101N10000O2O00000000001O000000001O0001O000001O00000001O01O00000001O01O00000000010O0000000001O01O00000001O01O00000001O01O00000001O01O00000001O01O00000001O01O00000001O00000000001O00000000001O00000000001O00000000001O000000001O000000001O000O101N1N2O2L3N2L5J5K6I6J7I7I7I7H8I8H9FSkn3"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 102780,
+        "synthetic": true,
+        "center_um": [
+          -872.8358667428666,
+          -744.8158484960971
+        ],
+        "nominal_width_um": 2.3728783459394847,
+        "truncated": true,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 25,
+      "image_id": 2,
+      "category_id": 3,
+      "bbox": [
+        716,
+        763,
+        5,
+        5
+      ],
+      "area": 23.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "lgi`04kg0100001OT`R1"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 122996,
+        "synthetic": true,
+        "center_um": [
+          -869.645570788029,
+          -743.8802486596479
+        ],
+        "nominal_width_um": 0.10327998109788175,
+        "truncated": true,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 26,
+      "image_id": 2,
+      "category_id": 3,
+      "bbox": [
+        70,
+        137,
+        4,
+        4
+      ],
+      "area": 13.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "Ydd13mg01OO10g[X`0"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 180043,
+        "synthetic": true,
+        "center_um": [
+          -879.9941382675636,
+          -753.9274572857719
+        ],
+        "nominal_width_um": 0.06722707812457086,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 27,
+      "image_id": 2,
+      "category_id": 3,
+      "bbox": [
+        605,
+        157,
+        14,
+        14
+      ],
+      "area": 149.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "QmU>6ig03M2N101N100001O001N1O3M3KPc_3"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 208614,
+        "synthetic": true,
+        "center_um": [
+          -871.3574408609039,
+          -753.5163687118766
+        ],
+        "nominal_width_um": 0.22119738214966192,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 28,
+      "image_id": 2,
+      "category_id": 3,
+      "bbox": [
+        307,
+        65,
+        11,
+        11
+      ],
+      "area": 86.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "TZV72lg04M3N001O000100N2O1Nl]a:"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 213954,
+        "synthetic": true,
+        "center_um": [
+          -876.1406207229815,
+          -755.0197446749288
+        ],
+        "nominal_width_um": 0.1890564737281846,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 29,
+      "image_id": 2,
+      "category_id": 3,
+      "bbox": [
+        715,
+        336,
+        11,
+        11
+      ],
+      "area": 94.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "cbh`04jg04M2O001O0000O2O1N3L^Uo0"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 243592,
+        "synthetic": true,
+        "center_um": [
+          -869.6174784004612,
+          -750.6858872901121
+        ],
+        "nominal_width_um": 0.17842234440162036,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 30,
+      "image_id": 2,
+      "category_id": 1,
+      "bbox": [
+        446,
+        356,
+        39,
+        38
+      ],
+      "area": 934.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "ck^:2lg05L3L4L4M4K3N1N3N1O2O001O000010O100O00100O100O010O1O1N1O2O1N2N101N2N3M5L3L5KQlc6"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 254201,
+        "synthetic": true,
+        "center_um": [
+          -873.7115884652412,
+          -750.1356973571136
+        ],
+        "nominal_width_um": 0.7317883553690194,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 31,
+      "image_id": 2,
+      "category_id": 3,
+      "bbox": [
+        691,
+        541,
+        7,
+        9
+      ],
+      "area": 51.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "ohV`05jg02N2O0001N2NRoc1"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 260893,
+        "synthetic": true,
+        "center_um": [
+          -870.032973214971,
+          -747.4145120654737
+        ],
+        "nominal_width_um": 0.14381386423907572,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 32,
+      "image_id": 2,
+      "category_id": 3,
+      "bbox": [
+        644,
+        542,
+        10,
+        11
+      ],
+      "area": 85.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "QaS?5ig03O1N101O00O2O1N2NPod2"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 273803,
+        "synthetic": true,
+        "center_um": [
+          -870.7612826043277,
+          -747.3859958320392
+        ],
+        "nominal_width_um": 0.16917088964318158,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 33,
+      "image_id": 2,
+      "category_id": 2,
+      "bbox": [
+        609,
+        542,
+        159,
+        155
+      ],
+      "area": 15688.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "P[Y>8eg06L4K4M3M3M3M3M2N3M3M2N3N2M2N3N2M2N3N1N3M3N1N3M3N1N3M2O2M3N1N3M3N1N3M2O2M2O2M2N3N1N3N1N2N2O1N2O1N1O2O0O2N101N100O1O100O100O1O010O1O10O0100O0010O010O01O010O010O00010O010O01O010O010O0010O0100O00100O1O010O100O1O101N100O1O2O0O2O1N1O2O1N2N2O2M2O1N3M2O2M2O2M2N3N2M2N3N1N3N2M2N3N2M2N3N1N3N2M2N3N2M2N3M2O2M3M2N3N2M2N3M3M3M3Lk\\O"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 298098,
+        "synthetic": true,
+        "center_um": [
+          -870.1031721801854,
+          -746.229327194188
+        ],
+        "nominal_width_um": 2.2104815367242354,
+        "truncated": true,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 34,
+      "image_id": 2,
+      "category_id": 3,
+      "bbox": [
+        200,
+        381,
+        8,
+        7
+      ],
+      "area": 47.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "o[f43lg02N2O000000O2ORdS="
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 391704,
+        "synthetic": true,
+        "center_um": [
+          -877.8775690948437,
+          -749.9915485585939
+        ],
+        "nominal_width_um": 0.13154786812611136,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 35,
+      "image_id": 2,
+      "category_id": 3,
+      "bbox": [
+        394,
+        415,
+        7,
+        8
+      ],
+      "area": 41.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "QmW95jg0101N11N101MQkb8"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 395566,
+        "synthetic": true,
+        "center_um": [
+          -874.7869673271744,
+          -749.4385173165999
+        ],
+        "nominal_width_um": 0.12462566261728501,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 36,
+      "image_id": 2,
+      "category_id": 2,
+      "bbox": [
+        743,
+        192,
+        25,
+        45
+      ],
+      "area": 795.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "o^]a03jg05K3N3L3N3M2M4M2N3L3N2N3N101N100010O01O010O01O00mI"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 429296,
+        "synthetic": true,
+        "center_um": [
+          -868.9224504692405,
+          -752.7057659956929
+        ],
+        "nominal_width_um": 0.6316599665717675,
+        "truncated": true,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 37,
+      "image_id": 2,
+      "category_id": 2,
+      "bbox": [
+        370,
+        444,
+        68,
+        67
+      ],
+      "area": 2793.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "ine85ig05L2N3M2N3M2N3M2O1N3M2N2N3N1N2N3N1N2N2N2O1N2N2N2O0O1O2N10O01O10O010O010O010O1O1O101N1O2N2O1N2N2O1N2N3M2O1N3M2N2O2M2N2N3M2O1N3M2N3M3L5JUQg7"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 453408,
+        "synthetic": true,
+        "center_um": [
+          -874.6827383328456,
+          -748.5057890685343
+        ],
+        "nominal_width_um": 0.9079503446826174,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 38,
+      "image_id": 2,
+      "category_id": 1,
+      "bbox": [
+        761,
+        281,
+        7,
+        22
+      ],
+      "area": 85.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "lPka02mg04M3L4M2N3L4TG"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 473312,
+        "synthetic": true,
+        "center_um": [
+          -868.3064486410883,
+          -751.2109447954806
+        ],
+        "nominal_width_um": 1.4489401430452493,
+        "truncated": true,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 39,
+      "image_id": 2,
+      "category_id": 3,
+      "bbox": [
+        575,
+        248,
+        7,
+        7
+      ],
+      "area": 35.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "i__=4lg01N2O01O1N2NVX[4"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 516877,
+        "synthetic": true,
+        "center_um": [
+          -871.8905328593366,
+          -752.1178505997193
+        ],
+        "nominal_width_um": 0.11565593527539404,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 40,
+      "image_id": 2,
+      "category_id": 2,
+      "bbox": [
+        108,
+        447,
+        52,
+        54
+      ],
+      "area": 1697.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "a^a25jg03M2N3M2O2M2N3N1N3M2O2M2N3M2O2M2N3N1N2N2O1N2O0O100O10O100O2O1N2N2O2M2N2N3N1N3M2O2M2N3N1N3M2O2M2N3M2O2LTaW>"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 520564,
+        "synthetic": true,
+        "center_um": [
+          -878.9993019708926,
+          -748.5580936423346
+        ],
+        "nominal_width_um": 0.7270332083619323,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 41,
+      "image_id": 2,
+      "category_id": 3,
+      "bbox": [
+        297,
+        600,
+        10,
+        10
+      ],
+      "area": 82.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "jZo65jg02N2O1O000001O1N2NVUi:"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 526817,
+        "synthetic": true,
+        "center_um": [
+          -876.3102594048385,
+          -746.4639932264029
+        ],
+        "nominal_width_um": 0.17281418441924373,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 42,
+      "image_id": 3,
+      "category_id": 2,
+      "bbox": [
+        338,
+        15,
+        46,
+        54
+      ],
+      "area": 1932.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "[am7;bg05L3L4M3M2M4M3M2N3N1N3N1O101N1O2O00001O001O000010O00001O01O01N101O0O101N1O2N1O2M2O2M2N3L3NZoo8"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 10120,
+        "synthetic": true,
+        "center_um": [
+          294.66636409105854,
+          1244.5222701220378
+        ],
+        "nominal_width_um": 0.7853237633548792,
+        "truncated": false,
+        "copper_occluded": true
+      }
+    },
+    {
+      "id": 43,
+      "image_id": 3,
+      "category_id": 2,
+      "bbox": [
+        207,
+        0,
+        67,
+        40
+      ],
+      "area": 1940.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "PXk44lg02N3M2N3M2N2N2N3M2N2N2N2N2N2N1O1O1O1O0000001OO100000000O10000O10000O100O100O10000O100O100O10000O100O100O100O10000O100O1O102M3M4L4L5Hf_b;"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 56130,
+        "synthetic": true,
+        "center_um": [
+          292.6942975933255,
+          1243.9576156293228
+        ],
+        "nominal_width_um": 0.9255760595564216,
+        "truncated": true,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 44,
+      "image_id": 3,
+      "category_id": 3,
+      "bbox": [
+        203,
+        400,
+        15,
+        15
+      ],
+      "area": 175.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "edh45jg03L3O1N2O0O100001O000O2N2N3L]Sl<"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 100772,
+        "synthetic": true,
+        "center_um": [
+          292.2240031933054,
+          1250.3807468830637
+        ],
+        "nominal_width_um": 0.24036618434133256,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 45,
+      "image_id": 3,
+      "category_id": 3,
+      "bbox": [
+        108,
+        376,
+        11,
+        9
+      ],
+      "area": 78.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "k[a25ig0201N1000000001N2N3LV\\V?"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 145495,
+        "synthetic": true,
+        "center_um": [
+          290.6652601463609,
+          1249.9475865301533
+        ],
+        "nominal_width_um": 0.17658992750373748,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 46,
+      "image_id": 3,
+      "category_id": 3,
+      "bbox": [
+        24,
+        611,
+        12,
+        12
+      ],
+      "area": 110.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "Vcb06ig02N2O1N100001O0O2O1N3Kk\\Ta0"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 192530,
+        "synthetic": true,
+        "center_um": [
+          289.32893010100634,
+          1253.7310017605937
+        ],
+        "nominal_width_um": 0.19251947335637765,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 47,
+      "image_id": 3,
+      "category_id": 2,
+      "bbox": [
+        283,
+        340,
+        101,
+        118
+      ],
+      "area": 10465.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "add6?Yg0=D;F8I7K5K5K4M4L3M3M3N2N2M3N2N1O2N2O0O2N1O2O1N100O2O0O2O0O101O0O101O00001N1000001O0000000O2O0000000000001O0001O000001O000000000001O01O0000000001O0000000000001O00000000001O0000001O000O10001O000O2O000OUeo8"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 223517,
+        "synthetic": true,
+        "center_um": [
+          294.43129317295075,
+          1250.2461590138741
+        ],
+        "nominal_width_um": 2.056548057122108,
+        "truncated": false,
+        "copper_occluded": true
+      }
+    },
+    {
+      "id": 48,
+      "image_id": 3,
+      "category_id": 1,
+      "bbox": [
+        120,
+        370,
+        153,
+        104
+      ],
+      "area": 9708.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "^]j21ng04K5K5L4K5L4K5L4L4L4M3L4M3L4M1N1O010O100O100O1O100O100O100O1O100O100O010O1O100O100O100O1O100O100O100O1O10O0100O100O1O100O10O010O01O010O010O010O1O010O010O010O0010O010O010O01O010O0100O10O0100O100O2O0O100O1O2N1O1O101N1O1O1O2N1O1O1O2N1O1O1O1O2N1O100O2N1O1O1O2N1O1O1O2N1O1O1O2N1O1O100O2N1O1O1O2N1O1O1O2L3J6J6JWlb;"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 243369,
+        "synthetic": true,
+        "center_um": [
+          291.9587583763837,
+          1250.5840477988136
+        ],
+        "nominal_width_um": 3.0228339389675414,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 49,
+      "image_id": 3,
+      "category_id": 3,
+      "bbox": [
+        134,
+        671,
+        4,
+        3
+      ],
+      "area": 10.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "PUU31ng02O000Qkg>"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 287444,
+        "synthetic": true,
+        "center_um": [
+          291.0382340519525,
+          1254.6161459245454
+        ],
+        "nominal_width_um": 0.0627553870701308,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 50,
+      "image_id": 3,
+      "category_id": 3,
+      "bbox": [
+        131,
+        97,
+        9,
+        12
+      ],
+      "area": 80.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "U[R35ig04M101OO011O0O3Lnlf>"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 302044,
+        "synthetic": true,
+        "center_um": [
+          291.024114281784,
+          1245.5038602273225
+        ],
+        "nominal_width_um": 0.18176514544546996,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 51,
+      "image_id": 3,
+      "category_id": 3,
+      "bbox": [
+        214,
+        73,
+        7,
+        9
+      ],
+      "area": 50.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "\\bP54jg03O1N11O001NfUj<"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 380186,
+        "synthetic": true,
+        "center_um": [
+          292.33926853464163,
+          1245.101256628563
+        ],
+        "nominal_width_um": 0.13986543552936623,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 52,
+      "image_id": 3,
+      "category_id": 1,
+      "bbox": [
+        0,
+        187,
+        68,
+        58
+      ],
+      "area": 2791.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "k5Q1of01O1O1O1O1O1O1O1O1O1O1O1O1O1O001O0000001O01O0001O000000001O0000001O00000100O1O1O100O1O1O100O1O1O100O1O1O100O1O1O100O0N3M3L4L4M3L4L4M3LYi\\`0"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 392985,
+        "synthetic": true,
+        "center_um": [
+          289.2772994676575,
+          1247.2848026537945
+        ],
+        "nominal_width_um": 1.4883312434062697,
+        "truncated": true,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 53,
+      "image_id": 3,
+      "category_id": 1,
+      "bbox": [
+        331,
+        16,
+        53,
+        48
+      ],
+      "area": 1904.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "QYh74lg05J5K6J5L0O2N100O1O2N100O2N1O101N1O1O2O0O1O1O2O000010O00010O0001O01O000O2N100O2O0O100O2N100O2O0O100O2O0OYoo8"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 410896,
+        "synthetic": true,
+        "center_um": [
+          294.63418666857706,
+          1244.527374346901
+        ],
+        "nominal_width_um": 1.1536383709119797,
+        "truncated": false,
+        "copper_occluded": true
+      }
+    },
+    {
+      "id": 54,
+      "image_id": 3,
+      "category_id": 2,
+      "bbox": [
+        75,
+        0,
+        82,
+        52
+      ],
+      "area": 2847.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "^Xh14ig06L2M4M2N2M3N2N2N2N2O1O1O1O1O1O1O1O1O1O1O1O1O1O1O1O1O1O001O1O1O00001O00000000O10000O1O100O1O1O1O1O1O1O1O1O1O1O1O1O1O1O1O1O1O1O1O1O1O1O1O1O1O1O1O1O1O1O1N2O1O1N4M4IoWZ>"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 486337,
+        "synthetic": true,
+        "center_um": [
+          290.7102709798605,
+          1244.034889356417
+        ],
+        "nominal_width_um": 1.1369179301868537,
+        "truncated": true,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 55,
+      "image_id": 3,
+      "category_id": 1,
+      "bbox": [
+        251,
+        507,
+        115,
+        105
+      ],
+      "area": 8626.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "dhl57hg08H7I7I7I8H7I7J3L2N1O2N1O2N1O2N1O2N2N1O2O0O2N1O2N1O2N2O001O0010O01O0010O01O1O010O0010O01O0010O01O1O010O001O010O000001O00001O0000001O0000001O0O10001O00001O0000001O00000O2M2N2O1N3M2O1N3M2N2O1N3M2O3L4L4L3N3L4L4M2M4L4L4M3L3M4M3L4L4Lfn\\9"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 496827,
+        "synthetic": true,
+        "center_um": [
+          293.7474890796684,
+          1252.7861596816056
+        ],
+        "nominal_width_um": 2.0902651883031553,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    },
+    {
+      "id": 56,
+      "image_id": 3,
+      "category_id": 3,
+      "bbox": [
+        24,
+        690,
+        12,
+        10
+      ],
+      "area": 102.0,
+      "segmentation": {
+        "size": [
+          768,
+          768
+        ],
+        "counts": "deb04jg04N1O001O000001O001O1N\\ZTa0"
+      },
+      "iscrowd": 0,
+      "attributes": {
+        "particle_id": 503840,
+        "synthetic": true,
+        "center_um": [
+          289.3388902890224,
+          1254.9753854504474
+        ],
+        "nominal_width_um": 0.21305510314007892,
+        "truncated": false,
+        "copper_occluded": false
+      }
+    }
+  ]
+}
